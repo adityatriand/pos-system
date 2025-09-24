@@ -27,7 +27,7 @@
             </div>
         </header>
 
-        <section class="p-4">
+        <section class="flex flex-col gap-4 p-4">
             <router-view />
         </section>
     </main>
